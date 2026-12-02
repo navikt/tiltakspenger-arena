@@ -30,7 +30,7 @@ data object LocalConfig : EnvironmentConfig {
     override val httpPort = 8080
     override val logbackConfigurationFile = "logback.xml"
 
-    // Appen har ingen lokal Texas-instans i docker-compose; endepunktene er tomme lokalt.
+    // Appen har ingen lokal Texas-instans; endepunktene er tomme lokalt.
     override val tokenEndpoint = ""
     override val tokenIntrospectionEndpoint = ""
     override val tokenExchangeEndpoint = ""

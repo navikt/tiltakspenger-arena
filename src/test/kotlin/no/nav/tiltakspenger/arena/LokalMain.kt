@@ -19,8 +19,7 @@ fun main() {
         securelog.error(e) { e.message }
     }
 
-    // TODO jah: Må legge til oracle-db i docker-compose.yml.
-    //  Gjetter på man kan fjerne zookeeper+kafka, men må synkronisere mock-oauth2-server med docker-compose.yml i tiltakspenger root.
+    // TODO jah: Det finnes ingen lokal Oracle-database ennå, så system-propertyene ARENADB_URL, ARENADB_USERNAME og ARENADB_PASSWORD må settes for hånd.
     flywayMigrate()
     start(host = "127.0.0.1", clock = Clock.system(zoneIdOslo))
 }
