@@ -27,7 +27,7 @@ sealed interface EnvironmentConfig {
 
 data object LocalConfig : EnvironmentConfig {
     override val profile = Profile.LOCAL
-    override val httpPort = 8080
+    override val httpPort = 8097
     override val logbackConfigurationFile = "logback.xml"
 
     // Appen har ingen lokal Texas-instans; endepunktene er tomme lokalt.
